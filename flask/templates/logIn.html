@@ -1,0 +1,27 @@
+  
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <link rel="stylesheet" href="{{url_for('static', filename='css/style.css')}}">
+        <title>LogIn</title>
+      </head>  
+      {% extends 'navigation.html' %}
+      {% block content %}
+<body><br><br><br><br>
+  <h2>LogIn</h2>
+	<form method="POST" action="{{ url_for('login') }}">
+		<label for="username">Username:</label>
+		<input type="text" id="username" name="username" value="Email" required>
+		<label for="password">Password:</label>
+		<input type="password" id="password" name="password" value="Password" required>
+		<input type="submit" value="LogIn">
+	</form>
+             
+        <!-- first log -->
+  
+</body>
+{% endblock %}
+</html>
